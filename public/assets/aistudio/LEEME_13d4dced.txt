@@ -1,0 +1,13 @@
+Cómo repetir el video
+1. Instala Python y FFmpeg, y la fuente Poppins.
+2. pip install sherpa-onnx==1.12.40 soundfile numpy pillow pycairo
+3. Descarga y descomprime en esta carpeta:
+   https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_0.tar.bz2
+4. Copia aquí tu logo con el nombre logo.png
+5. python 1_voz.py          (crea a.wav y meta.json)
+6. python 2_animacion.py 0  (repite con 1 y con 2)
+7. Crea l.txt con estas tres líneas:
+   file part0.mp4
+   file part1.mp4
+   file part2.mp4
+8. ffmpeg -f concat -i l.txt -i a.wav -c:v copy -af loudnorm=I=-14:TP=-1.5 -c:a aac -b:a 160k -ar 48000 video_final.mp4

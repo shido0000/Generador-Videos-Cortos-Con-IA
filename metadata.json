@@ -1,0 +1,6 @@
+{
+  "name": "Estudio Corto",
+  "description": "Generador web de videos verticales animados con guion, voz en español, subtítulos dinámicos y exportación directa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
